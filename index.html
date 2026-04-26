@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="EM SERVIZI - Idraulico Milano Pronto Intervento 24H. Riparazioni urgenti, perdite, spurghi e assistenza caldaie a Milano e provincia.">
+    <title>Idraulico Milano | EM SERVIZI | Pronto Intervento 24H</title>
+    <style>
+        /* Base Styles & Resets */
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        :root {
+            --primary-blue: #0A2540; 
+            --action-red: #D9381E; 
+            --light-bg: #F4F7F6;
+            --text-dark: #333333;
+        }
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            background-color: var(--light-bg);
+        }
+        a { text-decoration: none; }
+
+        /* Header - Sticky for easy access to the phone number */
+        header {
+            background: white;
+            padding: 15px 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+        .logo-container h1 {
+            font-size: 1.8rem;
+            color: var(--primary-blue);
+            margin-bottom: 2px;
+        }
+        .logo-container span {
+            font-size: 0.9rem;
+            font-weight: bold;
+            color: var(--action-red);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .call-btn-header {
+            background-color: var(--action-red);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 1.1rem;
+            transition: background 0.3s;
+        }
+        .call-btn-header:hover { background-color: #b82b15; }
+
+        /* Hero Section - Designed for high conversion */
+        .hero {
+            background: linear-gradient(rgba(10, 37, 64, 0.85), rgba(10, 37, 64, 0.85)), 
+                        url('https://images.unsplash.com/photo-1585704032915-c3400ca199e7?auto=format&fit=crop&q=80') center/cover;
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .hero h2 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+        .hero p {
+            font-size: 1.3rem;
+            margin-bottom: 30px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .hero-call-box {
+            background: white;
+            display: inline-block;
+            padding: 20px 40px;
+            border-radius: 8px;
+            border-bottom: 6px solid var(--action-red);
+        }
+        .hero-call-box p {
+            color: var(--text-dark);
+            font-size: 1rem;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .hero-call-box a {
+            color: var(--action-red);
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        /* Services Section */
+        .services { padding: 80px 5%; text-align: center; }
+        .services h2 {
+            font-size: 2.2rem;
+            color: var(--primary-blue);
+            margin-bottom: 40px;
+        }
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .card {
+            background: white;
+            padding: 40px 20px;
+            border-radius: 8px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-top: 4px solid var(--primary-blue);
+            transition: transform 0.3s;
+        }
+        .card:hover { transform: translateY(-5px); }
+        .card-icon { font-size: 3rem; margin-bottom: 15px; }
+        .card h3 { color: var(--primary-blue); margin-bottom: 15px; font-size: 1.4rem; }
+
+        /* Trust/Info Section */
+        .trust-banner {
+            background-color: var(--primary-blue);
+            color: white;
+            padding: 40px 5%;
+            text-align: center;
+        }
+        .trust-banner h3 { font-size: 1.8rem; margin-bottom: 10px; }
+
+        /* Footer */
+        footer {
+            background: #222;
+            color: #ddd;
+            padding: 50px 5%;
+            text-align: center;
+        }
+        .footer-info { margin-bottom: 20px; font-size: 1.1rem; }
+        .footer-info strong { color: white; }
+        .copyright { font-size: 0.9rem; color: #888; border-top: 1px solid #444; padding-top: 20px; margin-top: 20px; }
+
+        /* Mobile Responsiveness */
+        @media (max-width: 768px) {
+            .hero h2 { font-size: 2.2rem; }
+            .hero-call-box a { font-size: 1.8rem; }
+            .call-btn-header { font-size: 0.9rem; padding: 8px 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <h1>EM SERVIZI</h1>
+            <span>Idraulico Milano</span>
+        </div>
+        <a href="tel:+393407089328" class="call-btn-header">📞 Chiama Subito</a>
+    </header>
+
+    <section class="hero">
+        <h2>Pronto Intervento Idraulico 24H a Milano</h2>
+        <p>Emergenza idraulica? Arriviamo in tempi rapidi. Ripariamo perdite, tubi rotti e scaldabagni, giorno e notte, festivi inclusi.</p>
+        
+        <div class="hero-call-box">
+            <p>Siamo operativi ORA in Via Alberto Mario e dintorni</p>
+            <a href="tel:+393407089328">+39 340 708 9328</a>
+        </div>
+    </section>
+
+    <section class="services">
+        <h2>I Nostri Servizi di Pronto Intervento</h2>
+        <div class="service-grid">
+            <div class="card">
+                <div class="card-icon">💧</div>
+                <h3>Ricerca e Riparazione Perdite</h3>
+                <p>Interveniamo rapidamente per bloccare perdite d'acqua, infiltrazioni e tubature rotte prima che causino danni maggiori alla tua casa.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🪠</div>
+                <h3>Spurgo e Disostruzione</h3>
+                <p>Lavandini otturati, wc intasati o scarichi bloccati? Utilizziamo attrezzature professionali per liberare le tubature in pochi minuti.</p>
+            </div>
+            <div class="card">
+                <div class="card-icon">🔥</div>
+                <h3>Assistenza Scaldabagni e Caldaie</h3>
+                <p>Sei rimasto senza acqua calda? Offriamo diagnosi e riparazione immediata per scaldabagni elettrici, a gas e caldaie.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="trust-banner">
+        <h3>Perché Scegliere EM SERVIZI?</h3>
+        <p>✔️ Intervento Rapido a Milano | ✔️ Tariffe Trasparenti | ✔️ Reperibilità Notturna e Festiva 24/7</p>
+    </section>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>EM SERVIZI - Idraulico Pronto Intervento</strong></p>
+            <p>📍 Sede: Via Alberto Mario, 68, 20149 Milano MI, Italy</p>
+            <p>📞 Telefono: <a href="tel:+393407089328" style="color: var(--action-red);">+39 340 708 9328</a></p>
+            <p>🕒 Orari: Aperto 24 ore su 24, 7 giorni su 7</p>
+        </div>
+        <div class="copyright">
+            &copy; 2026 EM Servizi. Tutti i diritti riservati.
+        </div>
+    </footer>
+
+</body>
+</html>
